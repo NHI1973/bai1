@@ -1,0 +1,18 @@
+<%- include('../partials/header') %>
+    <h1>Thêm nhà cung cấp mới</h1>
+    <form action="/suppliers" method="POST">
+        <div>
+            <label for="name">Tên:</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+            <label for="address">Địa chỉ:</label>
+            <input type="text" id="address" name="address" required>
+        </div>
+        <div>
+            <label for="phone">Số điện thoại:</label>
+            <input type="text" id="phone" name="phone" required>
+        </div>
+        <button type="submit">Thêm</button>
+    </form>
+<%- include('../partials/footer') %>

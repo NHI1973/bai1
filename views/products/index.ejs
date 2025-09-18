@@ -1,0 +1,31 @@
+<%- include('../partials/header') %>
+    <h1>Danh sách sản phẩm</h1>
+    <a href="/products/new">Thêm sản phẩm mới</a>
+    <table>
+        <thead>
+            <tr>
+                <th>Tên</th>
+                <th>Giá</th>
+                <th>Số lượng</th>
+                <th>Nhà cung cấp</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% products.forEach(product => { %>
+                <tr>
+                    <td><%= product.name %></td>
+                    <td><%= product.price %></td>
+                    <td><%= product.quantity %></td>
+                    <td><%= product.supplierId.name %></td>
+                    <td>
+                        <a href="/products/<%= product._id %>/edit">Sửa</a>
+                        <form action="/products/<%= product._id %>/delete" method="POST" style="display:inline;">
+                            <button type="submit">Xóa</button>
+                        </form>
+                    </td>
+                </tr>
+            <% }) %>
+        </tbody>
+    </table>
+<%- include('../partials/footer') %>

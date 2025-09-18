@@ -1,0 +1,18 @@
+<%- include('../partials/header') %>
+    <h1>Chỉnh sửa nhà cung cấp</h1>
+    <form action="/suppliers/<%= supplier._id %>" method="POST">
+        <div>
+            <label for="name">Tên:</label>
+            <input type="text" id="name" name="name" value="<%= supplier.name %>" required>
+        </div>
+        <div>
+            <label for="address">Địa chỉ:</label>
+            <input type="text" id="address" name="address" value="<%= supplier.address %>" required>
+        </div>
+        <div>
+            <label for="phone">Số điện thoại:</label>
+            <input type="text" id="phone" name="phone" value="<%= supplier.phone %>" required>
+        </div>
+        <button type="submit">Cập nhật</button>
+    </form>
+<%- include('../partials/footer') %>
